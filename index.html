@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0c090e" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="description" content="RANCHO: un roguelike de cartas con manos de póker." />
+    <title>RANCHO</title>
+    <meta
+      name="claude:search"
+      content="RANCHO es un juego de cartas para el navegador: un roguelike de manos de póker, solitario. Se eligen de una a cinco cartas para armar manos que suman fichas por multiplicador y llegar al objetivo de cada una de las nueve rondas. Se ve como un arcade viejo y creepy en negro, hueso y rojo, con una criatura de dientes parejos y ojos de anillos que se come las cartas. Se juega en horizontal, con dedo, mouse o teclado."
+    />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="./iconos/icono-192.png" />
+    <link rel="apple-touch-icon" href="./iconos/icono-180.png" />
+    <script type="module" crossorigin src="./assets/index-xVfqQeLc.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C_v7vWFF.css">
+  </head>
+  <body>
+    <h1 class="solo-lectores">RANCHO</h1>
+    <div id="lienzo" aria-hidden="true"></div>
+    <main id="escenario"></main>
+    <dialog id="girar" aria-label="Girá el dispositivo">
+      <svg viewBox="0 0 32 32" shape-rendering="crispEdges" aria-hidden="true">
+        <path d="M9 1h14v30H9z" fill="#ece4d0" />
+        <path d="M11 4h10v22H11z" fill="#0c090e" />
+        <path d="M14 10h4v1h2v2h1v4h-1v2h-2v1h-4v-1h-2v-2h-1v-4h1v-2h2z" fill="#ece4d0" />
+        <path d="M15 13h2v1h1v2h-1v1h-2v-1h-1v-2h1z" fill="#0c090e" />
+        <path d="M15 28h2v1h-2z" fill="#ea2a2a" />
+      </svg>
+      <!-- El foco va al texto: así una tecla que venía apretada no toca el botón -->
+      <p tabindex="-1" autofocus>RANCHO se juega en horizontal.<br />Girá el dispositivo o agrandá la ventana.</p>
+      <button type="button" class="boton comun" data-orden="girar">Mi pantalla no gira</button>
+    </dialog>
+    <p id="voz" class="solo-lectores" aria-live="polite"></p>
+    <div id="sonda"></div>
+    <p class="falla" id="falla" hidden>RANCHO no pudo arrancar.<br />Recargá la página o probá con otro navegador.</p>
+    <noscript><p class="falla">RANCHO necesita JavaScript para funcionar.</p></noscript>
+    <script>
+      // Va acá para avisar aunque el juego no llegue a cargar
+      (function () {
+        function avisar() {
+          if (!document.documentElement.hasAttribute('data-listo')) document.getElementById('falla').hidden = false;
+        }
+        addEventListener('error', avisar, true);
+        addEventListener('unhandledrejection', avisar);
+      })();
+    </script>
+  </body>
+</html>
