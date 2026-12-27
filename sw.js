@@ -1,6 +1,6 @@
 // Generado al compilar. No editar.
-const CACHE = "rancho-90a7ab7f320bae0c";
-const ARCHIVOS = ["./assets/index-C8B49XE8.js","./assets/index-D1Gqx8e4.css","./assets/index.esm-BpJwXU3W.js","./assets/index.esm-CgwTGUp6.js","./assets/index.esm-DGb473wC.js","./assets/index.esm-DYNKXAEc.js","./assets/jersey-10-latin-400-normal-DsSZal0O.woff2","./assets/jersey-15-latin-400-normal-aNWaXnCO.woff2","./assets/jersey-20-latin-400-normal-V6SAKmc9.woff2","./assets/jersey-25-latin-400-normal-DrH65_QU.woff2","./assets/lamina-L8AJ8ix9.png","./iconos/icono-180.png","./iconos/icono-192.png","./iconos/icono-512.png","./","./manifest.webmanifest"];
+const CACHE = "rancho-9a6835de17c2bdde";
+const ARCHIVOS = ["./assets/index-BGRA5Kkk.js","./assets/index-DnClRz1y.css","./assets/index.esm-BpJwXU3W.js","./assets/index.esm-CgwTGUp6.js","./assets/index.esm-DGb473wC.js","./assets/index.esm-DYNKXAEc.js","./assets/jersey-10-latin-400-normal-DsSZal0O.woff2","./assets/jersey-15-latin-400-normal-aNWaXnCO.woff2","./assets/jersey-20-latin-400-normal-V6SAKmc9.woff2","./assets/jersey-25-latin-400-normal-DrH65_QU.woff2","./assets/lamina-DNCYjnJI.png","./iconos/icono-180.png","./iconos/icono-192.png","./iconos/icono-512.png","./","./manifest.webmanifest"];
 
 self.addEventListener('install', (evento) => {
   // 'reload' evita guardar una copia vieja de la caché HTTP.
