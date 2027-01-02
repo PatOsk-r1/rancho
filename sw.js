@@ -1,6 +1,6 @@
 // vite.config.js completa estos dos valores al compilar.
-const CACHE = "rancho-f7d4615f767cc50b";
-const ARCHIVOS = ["./","./assets/index-CYUoRQix.js","./assets/index.esm-BpJwXU3W.js","./assets/index.esm-CgwTGUp6.js","./assets/index.esm-DGb473wC.js","./assets/index.esm-DYNKXAEc.js","./assets/index-PFS744mJ.css","./assets/jersey-10-DsSZal0O.woff2","./assets/jersey-15-aNWaXnCO.woff2","./assets/jersey-20-V6SAKmc9.woff2","./assets/jersey-25-DrH65_QU.woff2","./assets/lamina-DyVOKnic.png","./iconos/icono-180.png","./iconos/icono-192.png","./iconos/icono-512.png","./manifest.webmanifest"];
+const CACHE = "rancho-c364dadecb7b3987";
+const ARCHIVOS = ["./","./assets/index-CAVvVNsH.js","./assets/index.esm-BpJwXU3W.js","./assets/index.esm-CgwTGUp6.js","./assets/index.esm-DGb473wC.js","./assets/index.esm-DYNKXAEc.js","./assets/index-B-RCALs6.css","./assets/jersey-10-DsSZal0O.woff2","./assets/jersey-15-aNWaXnCO.woff2","./assets/jersey-20-V6SAKmc9.woff2","./assets/jersey-25-DrH65_QU.woff2","./assets/lamina-DyVOKnic.png","./iconos/icono-180.png","./iconos/icono-192.png","./iconos/icono-512.png","./manifest.webmanifest"];
 
 self.addEventListener('install', (evento) => {
   // 'reload' evita guardar una copia vieja de la caché HTTP.
